@@ -1,5 +1,5 @@
 print("WELCOME TO TRUST FINANCE")
-print("Enter your personal details")
+print(f"Enter your personal details")
 name = input("Name: ")
 print(name)
 Account_number = input("Account number: ")
